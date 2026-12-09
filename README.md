@@ -19,10 +19,10 @@ Ordered by impact and how current each project is.
 | Project | What it solves | Link |
 | --- | --- | --- |
 | SEO Radar | Cross-references Search Console, GA4 and SEMrush exports and prioritizes what to optimize first. Runs entirely in the browser. | [repo](https://github.com/BabylonMood/seo-radar) · [demo](https://babylonmood.github.io/seo-radar/) |
-| Resto — table ordering | QR menu and automatic routing of orders between kitchen and bar, with a waiter view. Next.js, TypeScript and Supabase. | [repo](https://github.com/BabylonMood/restaurant-orders) |
-| Job Alerts Radar | Reads job alerts from email via IMAP, filters them by keywords and publishes a static dashboard on GitHub Pages. | [repo](https://github.com/BabylonMood/job-alerts-radar) · [demo](https://babylonmood.github.io/job-alerts-radar/) |
+| La Tavola — table ordering | QR menu and automatic routing of orders between kitchen and bar, with a waiter view. Next.js, TypeScript and Supabase. | [repo](https://github.com/BabylonMood/la-tavola) |
+| Job Alerts | Reads job alerts from email via IMAP, filters them by keywords and publishes a static dashboard on GitHub Pages. | [repo](https://github.com/BabylonMood/job-alerts) · [demo](https://babylonmood.github.io/job-alerts/) |
 | Content Studio | Produces Instagram content for a venue: photos with watermark, visual references and ready-to-publish copy. | [repo](https://github.com/BabylonMood/content-studio) · [demo](https://babylonmood.github.io/content-studio/) |
-| Job application tracker | Google Sheets + Apps Script tracker with dashboard, interview alerts and a side form. | [repo](https://github.com/BabylonMood/Seguimiento-de-trabajo) · [demo](https://babylonmood.github.io/Seguimiento-de-trabajo/) |
+| Marea | Google Sheets + Apps Script tracker with dashboard, interview alerts and a side form. | [repo](https://github.com/BabylonMood/marea) · [demo](https://babylonmood.github.io/marea/) |
 | Expense Tracker | Single-file expense tracker with OCR, multiple trackers, multi-currency and optional JSONBin sync. | [repo](https://github.com/BabylonMood/expense-tracker) · [demo](https://babylonmood.github.io/expense-tracker/) |
 
 More context, writing and case studies: [iara-carrero.netlify.app](https://iara-carrero.netlify.app/)
